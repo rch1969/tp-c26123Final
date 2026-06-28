@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css" />
+    <title>RCH Toys</title>
+  </head>
+  <body>
+    <header>
+      <a class="logo" href="../index.html"><img src="../img/logo.png" alt="nuestro logo" /></a>
+
+      <nav class="header-nav">
+        <ul>
+          <li>
+            <a href="../index.html">Inicio</a>
+          </li>
+          <li>
+            <a href="contacto.html">Contacto</a>
+          </li>
+          <li>
+            <a href="carrito.html" class="carrito-icono">
+                🛒 <span id="contador-carrito">0</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section class="contact">
+      <h1 class="titulo-contacto text-secondary">Contactanos</h1>
+
+      <form class="form-contacto" action="https://formspree.io/f/xrejokld" method="POST">
+        <div class="grupo-input">
+          <label for="email"> Su mail: </label>
+          <input id="email" type="email" name="email" />
+        </div>
+        <div class="grupo-input">
+          <label for="mensaje"> Mensaje: </label>
+          <textarea id="mensaje" name="message"></textarea>
+        </div>
+        <button class="btn bg-secondary text-dark" type="submit">Enviar</button>
+      </form>
+      </section>
+    </main>
+    <footer>
+      <p><img src="../img/rch.gif" alt="autor" />Sitio realizado por Ricardo Chiappe</p>
+      <nav>
+        <ul class="footer-list">
+          <li><img src="../img/iconos/telefono.png" alt="logo de whatsapp" /></li>
+          <li><img src="../img/iconos/instagram.png" alt="logo de instagram" /></li>
+          <li><img src="../img/iconos/direccion.png" alt="direccion" /></li>
+        </ul>
+      </nav>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="module" src="../js/contacto.js"></script>
+  </body>
+</html>

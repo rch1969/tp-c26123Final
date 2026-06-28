@@ -1,0 +1,98 @@
+[
+{
+"id": "1",
+"nombre": "MUÑECA BARBIE BÁSICA",
+"descripcion": "Altura 30 cm. / Edad: +3",
+"cat": "1",
+"precio": 15000,
+"img": "../img/m1.jpg"
+},
+{
+"id": "2",
+"nombre": "MUÑECA MONSTER HIGH DRACULAURA CUMPLEAÑOS 1600",
+"descripcion": "Edición especial",
+"cat": "1",
+"precio": 39200,
+"img": "../img/m2.jpg"
+},
+{
+"id": "3",
+"nombre": "CARE BEBES LLORONES CONEY/SAM/KATIE",
+"descripcion": "Edad recomendada: Mayores de 18 meses.",
+"cat": "1",
+"precio": 86900,
+"img": "../img/m3.jpg"
+},
+{
+"id": "4",
+"nombre": "MUÑECA BARBIE Y KEN FASHIONISTAS EN PATINES",
+"descripcion": "Edad minima recomendada: 3 años",
+"cat": "1",
+"precio": 99200,
+"img": "../img/m4.jpg"
+},
+{
+"id": "5",
+"nombre": "HOT WHEELS PACK",
+"descripcion": "20 unidades",
+"cat": "2",
+"precio": 84500,
+"img": "../img/a1.jpg"
+},
+{
+"id": "6",
+"nombre": "AUTOS CARS - Varios modelos",
+"descripcion": "Escala 1:55",
+"cat": "2",
+"precio": 29900,
+"img": "../img/a2.jpg"
+},
+{
+"id": "7",
+"nombre": "AUTO TOYLAND RADIO CONTROL",
+"descripcion": "Escala 1:16 / Edad mínima recomendada: +6 años",
+"cat": "2",
+"precio": 69500,
+"img": "../img/a3.jpg"
+},
+{
+"id": "8",
+"nombre": "COCINA PETIT GOURMET CON ACCESORIOS",
+"descripcion": "Medida del producto: 31 x 46 x 18 cm. / Edad minima recomendada: +3 años",
+"cat": "3",
+"precio": 32000,
+"img": "../img/pla1.jpg"
+},
+{
+"id": "9",
+"nombre": "CONSTRUCCION MAGNETICOS",
+"descripcion": "14 Piezas - Edad recomendada: +3 años",
+"cat": "3",
+"precio": 19700,
+"img": "../img/pla2.jpg"
+},
+{
+"id": "10",
+"nombre": "JUEGO DE MESA TOYLAND RUEDA DE PALABRAS",
+"descripcion": "Cantidad de jugadores: 2 a 8 jugadores / Edad recomendada: +8 años",
+"cat": "4",
+"precio": 21000,
+"img": "../img/mesa1.jpg"
+},
+{
+"id": "11",
+"nombre": "JUEGO DE MESA TEG TACTICA Y ESTRATEGIA DE GUERRA",
+"descripcion": "Jugadores: 2 a 6 jugadores / Edad: +12 años",
+"cat": "4",
+"precio": 55000,
+"img": "../img/mesa2.jpg"
+},
+{
+"id": "12",
+"nombre": "AJEDREZ PROFESIONAL STAUNTON",
+"descripcion": "Incluye: 32 piezas, bandeja y tablero / Edad recomendada: +6 años",
+"cat": "4",
+"precio": 46900,
+"img": "../img/mesa3.jpg"
+}
+]
